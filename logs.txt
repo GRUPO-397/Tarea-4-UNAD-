@@ -1,0 +1,47 @@
+2026-04-25 16:19:46.146898 - Datos inválidos del cliente
+2026-04-25 16:25:48.631610 - Datos inválidos del cliente
+2026-04-25 16:26:01.701096 - Intento de confirmación ejecutado
+2026-04-25 16:26:13.194495 - Intento de confirmación ejecutado
+2026-04-25 16:26:20.577009 - Intento de confirmación ejecutado
+2026-04-25 16:26:26.944264 - Intento de confirmación ejecutado
+2026-04-25 16:33:52.194976 - Datos inválidos del cliente
+2026-04-25 16:33:52.248651 - Intento de confirmación ejecutado
+2026-04-25 16:33:52.271005 - Horas inválidas
+2026-04-25 16:33:52.304203 - Error en confirmación: Servicio no disponible
+2026-04-25 16:33:52.326896 - Intento de confirmación ejecutado
+2026-04-25 16:33:52.359794 - Fallo en reserva
+2026-04-25 16:33:52.382432 - Intento de confirmación ejecutado
+2026-04-25 16:33:52.384504 - Intento de confirmación ejecutado
+2026-04-25 16:33:52.386040 - Error de prueba
+2026-04-25 16:33:52.387695 - invalid literal for int() with base 10: 'abc'
+2026-04-25 16:40:17.510085 - Datos inválidos del cliente
+2026-04-25 16:40:17.512272 - Intento de confirmación ejecutado
+2026-04-25 16:40:17.514022 - Horas inválidas
+2026-04-25 16:40:17.515622 - Error en confirmación: Servicio no disponible
+2026-04-25 16:40:17.517222 - Intento de confirmación ejecutado
+2026-04-25 16:40:17.518680 - Fallo en reserva
+2026-04-25 16:40:17.520210 - Intento de confirmación ejecutado
+2026-04-25 16:40:17.521828 - Intento de confirmación ejecutado
+2026-04-25 16:40:17.523152 - Error de prueba
+2026-04-25 16:40:17.524559 - invalid literal for int() with base 10: 'abc'
+2026-04-25 17:00:30.776648 - Datos inválidos del cliente
+2026-04-25 17:00:30.778811 - Intento de confirmación ejecutado
+2026-04-25 17:00:30.780400 - Horas inválidas
+2026-04-25 17:00:30.781804 - Error en confirmación: Servicio no disponible
+2026-04-25 17:00:30.783107 - Intento de confirmación ejecutado
+2026-04-25 17:00:30.784424 - Fallo en reserva
+2026-04-25 17:00:30.785703 - Intento de confirmación ejecutado
+2026-04-25 17:00:30.787115 - Intento de confirmación ejecutado
+2026-04-25 17:00:30.788281 - Error de prueba
+2026-04-25 17:00:30.789445 - invalid literal for int() with base 10: 'abc'
+2026-04-25 17:00:48.438185 - Primero crea un cliente
+2026-04-25 17:00:50.525835 - Datos inválidos del cliente
+2026-04-25 17:00:50.527962 - Intento de confirmación ejecutado
+2026-04-25 17:00:50.529728 - Horas inválidas
+2026-04-25 17:00:50.531333 - Error en confirmación: Servicio no disponible
+2026-04-25 17:00:50.532590 - Intento de confirmación ejecutado
+2026-04-25 17:00:50.533789 - Fallo en reserva
+2026-04-25 17:00:50.535185 - Intento de confirmación ejecutado
+2026-04-25 17:00:50.536367 - Intento de confirmación ejecutado
+2026-04-25 17:00:50.537971 - Error de prueba
+2026-04-25 17:00:50.539243 - invalid literal for int() with base 10: 'abc'
